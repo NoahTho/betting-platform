@@ -1,0 +1,15 @@
+{
+  "name": "betting-platform",
+  "version": "1.0.0",
+  "description": "A betting platform application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npm start",
+    "start": "node server.js",
+    "build": "echo 'Build script'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": ["betting", "platform"],
+  "author": "",
+  "license": "ISC"
+}
